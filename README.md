@@ -2,7 +2,9 @@
 
 In 2024, Sarawak's domestic water demand fell by 25 million litres per day and non-domestic demand rose by 14. This project compares the state with Malaysia, examines local demand by category and checks how much the results depend on published totals.
 
-[Executive summary](docs/executive_summary.md) · [SQL views](src/views.sql) · [Data checks](reports/gaps.csv) · [Source manifest](reports/manifest.json)
+[Project handbook (PDF)](output/pdf/Sarawak-Handbook.pdf) · [Documentation guide](docs/README.md) · [Executive summary](docs/executive_summary.md) · [Dashboard guide](docs/dashboard.md)
+
+For reproducibility, see the [data dictionary](docs/dictionary.md), [methods](docs/methods.md), [quality checks](docs/quality.md), [source manifest](reports/manifest.json) and [maintenance runbook](docs/operations.md).
 
 ![Sarawak and national non-domestic water shares](reports/benchmark.png)
 
@@ -10,7 +12,7 @@ In 2024, Sarawak's domestic water demand fell by 25 million litres per day and n
 
 Use Python 3.12 from the repository root. On the prepared Windows workspace, double-click **Open Dashboard.cmd** to explore the local database. Stop the server with Ctrl+C before rebuilding.
 
-For a fresh Windows checkout, run these commands in PowerShell. No activation or credentials are required.
+If you downloaded a ZIP, extract it and open a terminal in the folder containing requirements.txt. The first build downloads the inputs. The bundled charts and tables are available offline. For a fresh Windows checkout, run these commands in PowerShell. No activation or credentials are required.
 
 ```powershell
 py -3.12 -m venv .venv
@@ -21,6 +23,8 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m src.report
 .\.venv\Scripts\python.exe -m pytest -q
 .\.venv\Scripts\ruff.exe check .
+.\.venv\Scripts\ruff.exe format --check .
+.\.venv\Scripts\python.exe -m docs.audit
 & '.\Open Dashboard.cmd'
 ```
 
@@ -36,6 +40,8 @@ python -m src.warehouse
 python -m src.report
 python -m pytest -q
 ruff check .
+ruff format --check .
+python -m docs.audit
 python -m streamlit run app.py
 ```
 
@@ -75,7 +81,16 @@ FROM division_share WHERE yr = 2017 ORDER BY share_pct DESC;
 
 The [workflow](.github/workflows/ci.yml) runs Ruff and pytest on pushes and pull requests. It tests synthetic worksheets, SQL and committed reports without calling the portals. The extra local integration check runs when the database exists.
 
-The local project already has commits. For a new empty GitHub repository, use the following PowerShell commands after reviewing the tracked files.
+The local Git checkout already has commits. A ZIP omits Git history. Only if you are starting a repository from the extracted ZIP, run these commands first.
+
+```powershell
+git init -b main
+git add .gitattributes .gitignore .env.example README.md docs src tests reports output/pdf .github requirements.txt sources.json app.py "Open Dashboard.cmd"
+git diff --cached --stat
+git commit -m "Add Sarawak utility analysis and documentation"
+```
+
+For a new empty GitHub repository, use the following PowerShell commands after reviewing the tracked files. If origin already exists, verify its URL with `git remote -v` and skip the add command.
 
 ```powershell
 git status --short
@@ -90,7 +105,7 @@ git push -u origin main
 For subsequent changes, stage only reviewed project files.
 
 ```powershell
-git add README.md docs src tests app.py reports requirements.txt sources.json .github
+git add README.md docs src tests app.py reports output/pdf requirements.txt sources.json .github
 git diff --cached --stat
 git commit -m "Refresh Sarawak utility analysis"
 git push
