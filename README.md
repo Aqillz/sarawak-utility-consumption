@@ -10,9 +10,9 @@ For reproducibility, see the [data dictionary](docs/dictionary.md), [methods](do
 
 ## Quickstart
 
-Use Python 3.12 from the repository root. On the prepared Windows workspace, double-click **Open Dashboard.cmd** to explore the local database. Stop the server with Ctrl+C before rebuilding.
+Use Python 3.12 from the repository root. On the prepared Windows workspace, double-click **Open Dashboard.cmd** to explore the bundled reports. Stop the server with Ctrl+C before rebuilding.
 
-If you downloaded a ZIP, extract it and open a terminal in the folder containing requirements.txt. The first build downloads the inputs. The bundled charts and tables are available offline. For a fresh Windows checkout, run these commands in PowerShell. No activation or credentials are required.
+If you downloaded a ZIP, extract it and open a terminal in the folder containing requirements.txt. To launch just the dashboard, install requirements and run the Streamlit command without rebuilding any data. The full pipeline downloads the inputs. The bundled charts and tables are available offline. For a fresh Windows checkout, run these commands in PowerShell. No activation or credentials are required.
 
 ```powershell
 py -3.12 -m venv .venv
@@ -62,7 +62,7 @@ The Sarawak Data catalogue identifies these four workbooks or collections as Cre
 1. [Ingest](src/ingest.py) reads the 11 URLs in [sources.json](sources.json), validates the downloads and records SHA-256 digests and UTC times in `data/raw/manifest.json`. Compare hashes with the release manifest before regenerating reports. Upstream files may change.
 2. [Transform](src/transform.py) checks hashes, locates sheet headers, expands merged key cells and converts category columns to rows. Duplicate keys and unfamiliar categories stop the build. Zero, missing, invalid and negative entries retain flags in `data/clean/`. Nothing is imputed.
 3. [Warehouse](src/warehouse.py) creates `data/warehouse/utilities.duckdb`. The water key is source, division, month and category. Keep sources separate. The total row overlaps category rows. Use [monthly](reports/monthly.csv) for published totals and [category mix](reports/category_mix.csv) for observed non-negative components. A gap equals published volume minus components.
-4. [Report](src/report.py) exports 11 CSV tables, a manifest and two charts. Growth uses consecutive 12-month periods only. Divide monthly m³ by days in that month and 1,000 to obtain MLD. The five-division comparison requires a full year. The mixed tariff class stays separate from the national two-sector split.
+4. [Report](src/report.py) exports 12 CSV tables, a manifest and two charts. Growth uses consecutive 12-month periods only. Divide monthly m³ by days in that month and 1,000 to obtain MLD. The five-division comparison requires a full year. The mixed tariff class stays separate from the national two-sector split.
 5. [Dashboard](app.py) filters by publisher, division, year and category and exports the selection. The [executive summary](docs/executive_summary.md) interprets the December 2026 snapshot. Review its text and snapshot tests after any source update.
 
 ![Consumption by division](reports/divisions.png)

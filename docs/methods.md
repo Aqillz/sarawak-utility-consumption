@@ -9,7 +9,7 @@ The analysis separates three questions. How does Sarawak compare with Malaysia? 
 | Download | [Ingest](../src/ingest.py) reads [11 source URLs](../sources.json). Each validated download replaces its local copy. A successful batch writes a manifest with file, URL, SHA-256 and UTC retrieval time. |
 | Normalize | [Transform](../src/transform.py) verifies hashes, finds water headers containing Month and Total, expands vertical merges in key columns and reshapes each category into a row. It rejects duplicate keys and unfamiliar division or category names. |
 | Model | [Warehouse](../src/warehouse.py) reads three clean CSVs into DuckDB. [Eight SQL views](../src/views.sql) preserve source identity. The new database replaces the previous file after the build closes. |
-| Publish locally | [Report](../src/report.py) exports eight views and three filtered tables, two charts and the manifest. The [dashboard](../app.py) queries the warehouse directly, so regenerate the reports after a rebuild. |
+| Publish locally | [Report](../src/report.py) exports eight views and four additional tables, two charts and the manifest. The [dashboard](../app.py) reads those CSVs, so regenerate the reports after a rebuild. |
 
 ## Source conventions
 

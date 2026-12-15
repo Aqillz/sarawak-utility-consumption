@@ -48,5 +48,6 @@ Each linked CSV contains a header. Row counts exclude the header. Blank results 
 | [exceptions](../reports/exceptions.csv) · 241 | Water table rows with a flag other than ok, including recorded zeros. |
 | [gaps](../reports/gaps.csv) · 38 | Monthly rows with a nonzero gap_m3. A missing total cannot produce a numeric gap. |
 | [peaks](../reports/peaks.csv) · 7 | Monthly rows with Sibu’s highest observed daily_mld for each year. |
+| [monthly_categories](../reports/monthly_categories.csv) · 1603 | Monthly category volumes by source and division with quality flags. No source text column is exported. |
 
-The first eight files correspond to SQL views. The last three are [report queries](../src/report.py). The [manifest](../reports/manifest.json) identifies each source by file, url, sha256 and pulled_utc. The benchmark and divisions PNG figures summarize the two main comparisons.
+The first eight files correspond to SQL views. The last four are [report queries](../src/report.py). The [manifest](../reports/manifest.json) identifies each source by file, url, sha256 and pulled_utc. The benchmark and divisions PNG figures summarize the two main comparisons.

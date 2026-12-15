@@ -1,0 +1,21 @@
+[server]
+enableCORS = true
+enableXsrfProtection = true
+enableStaticServing = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#006C70"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F5F6"
+textColor = "#122F42"
+headingFont = "serif"
+baseRadius = "small"
+chartCategoricalColors = ["#006C70", "#AD531C", "#485692"]

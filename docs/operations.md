@@ -33,7 +33,7 @@ ruff format --check .
 python -m docs.audit
 ```
 
-The documented build has ten tests with a local warehouse. Without that file the offline run skips one integration test. A new count is a reason to investigate before revising the expected snapshot.
+The documented build has eleven tests with a local warehouse. Without that file the offline run skips one integration test. A new count is a reason to investigate before revising the expected snapshot.
 
 ## Troubleshooting and recovery
 
@@ -44,7 +44,7 @@ The documented build has ten tests with a local warehouse. Without that file the
 | Missing manifest or checksum mismatch | Restore a complete matching snapshot or rerun ingest. Editing the digest would hide a mismatched input. |
 | Unmapped category or date error | Open the original sheet and compare the header, merge ranges and units with the parser. Add a small regression test before accepting a changed format. |
 | Missing database or file in use | Stop the dashboard and close database clients. Run transform, warehouse and report from the project root. Restart the app. |
-| App differs from CSV | Confirm the project folder and filters. The app reads DuckDB while CSV files come from the last report run. Rebuild both from the same snapshot. |
+| App differs from CSV | Confirm the project folder and filters. The app reads the last report export. Rebuild reports and restart the app. |
 | Unexpected test change | Compare manifests, run the audit queries and inspect changed rows. Restore the prior complete raw snapshot and rerun from transform if the change cannot be explained. |
 
 ## Handoff and publication

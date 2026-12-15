@@ -14,6 +14,8 @@ NAVY = "#12354b"
 TEAL = "#007d78"
 GOLD = "#ab5019"
 QUERIES = {
+    "monthly_categories": """SELECT source, division, period, category, m3, flag
+        FROM water ORDER BY source, division, period, category""",
     "benchmark": "SELECT * FROM benchmark ORDER BY state,yr",
     "division_share": "SELECT * FROM division_share ORDER BY yr,components_m3 DESC",
     "category_mix": "SELECT * FROM category_mix ORDER BY source,division,yr,category",
