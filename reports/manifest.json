@@ -1,0 +1,68 @@
+[
+  {
+    "file": "ministry.xlsx",
+    "url": "https://catalog.sarawak.gov.my/dataset/08269c9e-21f9-46d8-979d-54db919fd74c/resource/f060375b-6ddf-4799-ae2b-0526a1f97ea6/download/water-consumption-analysis-in-sarawak-2017-2018.xlsx",
+    "sha256": "5852c2313e3ba4d3e8827571e983b10f3d764502c89986106ab2364b53452347",
+    "pulled_utc": "2026-12-15T13:21:26.437819+00:00"
+  },
+  {
+    "file": "tariff.xlsx",
+    "url": "https://catalog.sarawak.gov.my/dataset/fe930f91-ed09-4801-a868-c9ee69c580bc/resource/c293fd22-78dc-40e4-9d5b-b199bc87f665/download/waterconsumptionanalysis2017.xlsx",
+    "sha256": "5367f1e89b0d47038f9ebb003ed936cf8f944180309a9b765042059629110543",
+    "pulled_utc": "2026-12-15T13:21:26.463463+00:00"
+  },
+  {
+    "file": "power.xlsx",
+    "url": "https://catalog.sarawak.gov.my/dataset/deca6b93-f917-4142-86a4-86f58816828b/resource/cd0ffd89-71dd-4bcf-8b36-fafb84b02b15/download/2025_epu-sarawak_summary_sarawak-unit-generated-and-consumption-of-electricity.xlsx",
+    "sha256": "914e77864ab089ad4e691c868c3564f3fa703c41749360459df2b9e160c41947",
+    "pulled_utc": "2026-12-15T13:21:26.437819+00:00"
+  },
+  {
+    "file": "sibu2017.xlsx",
+    "url": "https://catalog.sarawak.gov.my/dataset/e517eb76-7521-4164-98a0-1546195e1cbf/resource/8d005ba1-b2e0-498e-85df-32af03726157/download/water-consumption-analysis-by-division-and-type-of-usage-in-sarawak-year-2017.xlsx",
+    "sha256": "4e00a50b4db5d58e022b03106b8a0850ea563074e090deeda99165d8957c4d98",
+    "pulled_utc": "2026-12-15T13:21:26.430783+00:00"
+  },
+  {
+    "file": "sibu2018.xlsx",
+    "url": "https://catalog.sarawak.gov.my/dataset/e517eb76-7521-4164-98a0-1546195e1cbf/resource/9fb6d987-d41c-4e01-b3c4-aee9aa162d14/download/water-consumption-analysis-by-division-and-type-of-usage-in-sarawak-year-2018.xlsx",
+    "sha256": "90457223a66dd63392ecbc7d24743ed483e9e413e1843a5afd1a58d3569014dc",
+    "pulled_utc": "2026-12-15T13:21:26.742235+00:00"
+  },
+  {
+    "file": "sibu2019.xlsx",
+    "url": "https://catalog.sarawak.gov.my/dataset/e517eb76-7521-4164-98a0-1546195e1cbf/resource/4b739300-3551-4960-9725-49f0eb8b7a2b/download/water-consumption-analysis-in-sarawak-by-division-and-type-of-usage-for-year-2019.xlsx",
+    "sha256": "d4f3b3a1ae762d766fc6e1102240690b1b32275b2d18366a011696fca8414451",
+    "pulled_utc": "2026-12-15T13:21:26.724431+00:00"
+  },
+  {
+    "file": "sibu2020.xlsx",
+    "url": "https://catalog.sarawak.gov.my/dataset/e517eb76-7521-4164-98a0-1546195e1cbf/resource/a604d4e4-a7b4-467b-8cf9-1bb42683340d/download/water-consumption-analysis-by-division-and-type-of-usage-in-sarawak-year-2020.xlsx",
+    "sha256": "aae666af55cf26261e84b67f7126255aa64e9d70a92941b166f573ee6a6cf103",
+    "pulled_utc": "2026-12-15T13:21:26.749220+00:00"
+  },
+  {
+    "file": "sibu2021.xlsx",
+    "url": "https://catalog.sarawak.gov.my/dataset/e517eb76-7521-4164-98a0-1546195e1cbf/resource/74aee3c4-05a3-4c71-ac1f-4fdde8fc2572/download/water-consumption-analysis-in-sarawak-by-division-and-type-of-usage-for-year-2021.xlsx",
+    "sha256": "e394f8ca6a7bc1588c74a207a6d440735587628a9d8373645b3f1224aaaf0872",
+    "pulled_utc": "2026-12-15T13:21:26.750232+00:00"
+  },
+  {
+    "file": "sibu2022.xlsx",
+    "url": "https://catalog.sarawak.gov.my/dataset/e517eb76-7521-4164-98a0-1546195e1cbf/resource/1f0ec496-8dd2-4ad1-b6b9-6378346a9dcc/download/water-consumption-analysis-in-sarawak-by-division-and-type-of-usage-for-year-2022.xlsx",
+    "sha256": "5b7672b4afebe9ca5639a52a00386e1fc21a52f388bf0c27945550163014b6ea",
+    "pulled_utc": "2026-12-15T13:21:26.991240+00:00"
+  },
+  {
+    "file": "sibu2023.xlsx",
+    "url": "https://catalog.sarawak.gov.my/dataset/e517eb76-7521-4164-98a0-1546195e1cbf/resource/b82646e2-bd32-4c84-9d50-93bb361b65b4/download/water-consumption-analysis-in-sarawak-by-division-and-type-of-usage-for-year-2023.xlsx",
+    "sha256": "80692273fa856ee30e503ed496d3dece59160fa5f0ad6bcd80fc74c3fc383a84",
+    "pulled_utc": "2026-12-15T13:21:27.011456+00:00"
+  },
+  {
+    "file": "water.csv",
+    "url": "https://storage.data.gov.my/water/water_consumption.csv",
+    "sha256": "dc5f8adafe042f57c9a0103121dfb84fbd78fb8d9faf270d561931a2b06d607c",
+    "pulled_utc": "2026-12-15T13:21:27.101727+00:00"
+  }
+]
