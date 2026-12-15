@@ -1,5 +1,9 @@
 # Sarawak Utility & Water Consumption Analysis
 
+## [Open the live Streamlit dashboard ↗](https://sarawak-utility-consumption.streamlit.app/)
+
+Explore state trends, compare five divisions, filter monthly records and download CSVs. No installation or sign-in required.
+
 In 2024, Sarawak's domestic water demand fell by 25 million litres per day and non-domestic demand rose by 14. This project compares the state with Malaysia, examines local demand by category and checks how much the results depend on published totals.
 
 [Project handbook (PDF)](output/pdf/Sarawak-Handbook.pdf) · [Documentation guide](docs/README.md) · [Executive summary](docs/executive_summary.md) · [Dashboard guide](docs/dashboard.md)
